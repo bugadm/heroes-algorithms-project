@@ -1,0 +1,6 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "heroes_student_task/libs/heroes_task_lib-1.0-SNAPSHOT.jar"
+    ]
+}
